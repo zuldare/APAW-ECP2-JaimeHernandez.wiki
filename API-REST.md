@@ -15,4 +15,4 @@ Ejemplo: `GET /tasks/5`
 
 Parámetros | Respuesta | Respuesta si _id_ no entero
 --|--|--
--- | `OK (200) {"id":5,"state":"CREATED"}` | `BAD_REQUEST(400)<br>`{"error":"RequestInvalidException"}`
+-- | `OK (200) {"id":5,"state":"CREATED"}` | `BAD_REQUEST(400)`<br>`{"error":"RequestInvalidException"}`
