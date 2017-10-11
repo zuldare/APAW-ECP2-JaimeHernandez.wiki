@@ -33,4 +33,4 @@ Ejemplo: `DELETE /tasks/1`
 
 Parámetros | Respuesta
 --|--
---| `OK (200) {"id":1}`
+--| `OK (204) {"id":1}`
