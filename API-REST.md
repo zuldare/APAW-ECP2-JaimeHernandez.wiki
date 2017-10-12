@@ -54,7 +54,7 @@ Parámetros | Respuesta
 --| `NO CONTENT (204)`
 
 
-## Cerrar el estado de una tarea concreta `PATCH /tasks{id}/close` 
+## Cerrar el estado de una tarea concreta `PATCH /tasks/{id}/close` 
 > Poner el estado de una tarea concreta a cerrada. 
 
 Ejemplo: `PATCH /tasks/1/close`
