@@ -38,7 +38,7 @@ Parámetros | Respuesta
 ## Devolver la lista de usuarios que realizan una tarea `GET /tasks/{id}/users`
 > Devuelve el listado de usuarios que realizan una tarea concreta.
 
-Ejemplo: `GET /tasks/{id}/1`
+Ejemplo: `GET /tasks/1/users`
 
 Parámetros | Respuesta | Respuesta si <br/>id no existe <br/>id no entero
 --|--|--
