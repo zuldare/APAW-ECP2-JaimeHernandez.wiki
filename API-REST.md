@@ -52,3 +52,13 @@ Ejemplo: `DELETE /tasks`
 Parámetros | Respuesta
 --|--
 --| `NO CONTENT (204)`
+
+
+## Cerrar el estado de una tarea concreta `PATCH /tasks{id}/close` 
+> Poner el estado de una tarea concreta a cerrada. 
+
+Ejemplo: `PATCH /tasks/1/close`
+
+Parámetros | Respuesta | Respuesta errónea
+--|--|--
+--| `OK (200) {"id":5,"state":"CREATED"}` |`BAD_REQUEST(400)`
