@@ -61,4 +61,4 @@ Ejemplo: `PATCH /tasks/1/close`
 
 Parámetros | Respuesta | Respuesta errónea
 --|--|--
---| `OK (200) {"id":5,"state":"CLOSED"}` |`BAD_REQUEST(400)`
+--| `OK (200) {"id":5,"state":"CLOSED"}` |`BAD_REQUEST(400)`<br>`{"error":"TaskIdNotFoundException"}`<br> `{"error":"RequestInvalidException"}`
